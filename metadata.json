@@ -1,0 +1,5 @@
+{
+  "name": "Q-Meme GenAI",
+  "description": "Transform your photos into a 4x6 grid of custom, hand-drawn Q-version WeChat-style stickers using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
